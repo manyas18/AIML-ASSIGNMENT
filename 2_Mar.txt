@@ -1,0 +1,19 @@
+1. College
+Problem: Student Performance Prediction
+Input: Study hours, attendance, previous marks
+Output: Final marks / pass-fail
+
+2. Healthcare
+Problem: Disease Prediction
+Input: Age, symptoms, medical history
+Output: Disease type or risk level
+
+3. Shopping
+Problem: Product Recommendation
+Input: User search history, past purchases
+Output: Suggested products
+
+4. Transportation
+Problem: Traffic Prediction
+Input: Time, location, past traffic data
+Output: Traffic level (low/high)

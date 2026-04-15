@@ -1,0 +1,19 @@
+1. Face Unlock (Mobile Phones): Detects face to unlock device
+2. Security Surveillance: Detects suspicious people or objects
+3. Attendance System: Marks attendance using face recognition
+4. Self-Driving Cars: Detects pedestrians, vehicles, traffic signs
+5. Shopping Stores: Detects products and tracks customer behavior
+
+Problem: Manual attendance takes time and can be manipulated.
+Solution: Use face detection system to mark attendance automatically.
+
+Input:
+Camera image/video
+Student faces
+
+Process:
+Detect faces using camera
+Match with stored student data
+
+Output:
+Attendance marked automatically

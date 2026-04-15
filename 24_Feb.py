@@ -1,0 +1,10 @@
+import pandas as pd
+df = pd.read_csv("Student_Marks.csv")   
+print("Top 5 Rows:")
+print(df.head())
+print("\nHighest Value in Each Numeric Column:")
+print(df.max(numeric_only=True))
+highest_column = df.max(numeric_only=True).idxmax()
+print("\nColumn with Highest Overall Value:", highest_column)
+print("\nMissing Values in Each Column:")
+print(df.isnull().sum())

@@ -1,0 +1,21 @@
+Project Title: Student Performance Prediction System
+
+Problem Statement: Students often struggle to understand how their study habits affect their performance. This project aims to predict student marks based on study-related factors.
+
+Dataset: A simple dataset containing:
+Study hours
+Attendance
+Previous marks
+Final marks
+(Data can be manually created or collected from students)
+
+Algorithm: Linear Regression
+Used to find relationship between study habits and marks
+Simple and suitable for prediction tasks
+
+Expected Output:
+Predicted marks of students
+Understanding of how study hours affect performance
+Helps students improve their study plan
+
+This project will help in analyzing student performance and making better academic decisions using Machine Learning.

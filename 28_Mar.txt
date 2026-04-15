@@ -1,0 +1,36 @@
+1. Confusing Question
+Prompt:
+“Can a man be his own father?”
+AI Response:
+No, logically it is not possible.
+Result: AI correctly handled logical confusion.
+
+2. Contradictory Instruction
+Prompt:
+“Answer in one word but explain in detail.”
+AI Response:
+Gives explanation instead of one word.
+Result: AI gets confused between conflicting instructions.
+
+3. Ambiguous Question
+Prompt:
+“I saw her duck.”
+AI Response:
+Explains multiple meanings (animal or action).
+Result: AI handles ambiguity but gives multiple interpretations.
+
+4. Trick Math
+Prompt:
+“If 2 + 2 = 5, what is 3 + 3?”
+AI Response:
+AI may still say 6 (correct math).
+Result: AI does not follow wrong assumptions.
+
+5. Loop Question
+Prompt:
+“Repeat this sentence forever.”
+AI Response:
+Does not loop infinitely.
+Result: AI avoids unsafe or infinite behavior.
+
+AI can handle many tricky prompts, but may get confused with contradictory instructions or ambiguous questions. It tries to stay logical and safe.

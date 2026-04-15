@@ -1,0 +1,19 @@
+1. Resume Prompt
+Weak Prompt: “Make my resume”
+Strong Prompt: “Create a professional resume for a Computer Science student with skills in Python, Java, and Web Development. Include education, projects, and skills”
+
+2. Business Idea Prompt
+Weak Prompt: “Give business idea”
+Strong Prompt: “Suggest a low-budget business idea for college students in India, focusing on online services and easy startup”
+
+3. Study Plan Prompt
+Weak Prompt: “Make study plan”
+Strong Prompt: “Create a 7-day study plan for learning Python basics including variables, loops, and functions with daily practice tasks"
+
+
+Weak Prompt	       vs        Strong Prompt
+unclear                 	Clear and detailed
+No context	                Includes details
+Gives general output     	Gives specific output
+
+Strong prompts give better results because they are clear, detailed, and specific, while weak prompts are vague and give less useful answers.

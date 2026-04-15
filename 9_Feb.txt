@@ -1,0 +1,10 @@
+1. Google Search: Google uses AI and Machine Learning to understand search queries and show the most relevant results based on past searches, location, and user behavior.
+2. YouTube Recommendations: YouTube recommends videos by analyzing watch history, likes, and viewing time using ML algorithms to predict what a user may want to watch next.
+3. Google Maps: Google Maps uses AI to provide the fastest routes by analyzing real-time traffic data, user movement patterns, and historical traffic trends.
+4. Voice Assistants (Google Assistant, Alexa, Siri): Voice assistants use AI and ML to recognize speech, understand commands, and improve responses over time based on user interactions.
+5. Email Spam Filtering (Gmail): Gmail uses Machine Learning to detect spam emails by analyzing email content, sender behavior, and user feedback.
+6. Netflix Recommendations: Netflix uses AI to suggest movies and shows by learning from viewing history, ratings, and preferences of similar users.
+7. Face Unlock in Smartphones: Face unlock uses AI to recognize facial features and match them with stored data to securely unlock the device.
+8. Online Shopping Recommendations (Amazon, Flipkart): E-commerce platforms use ML to recommend products based on browsing history, previous purchases, and user preferences.
+9. Social Media Feeds (Instagram, Facebook): Social media platforms use AI to show posts, reels, and ads based on user interests, interactions, and engagement patterns.
+10. Chatbots in Customer Support: Chatbots use AI and ML to understand user queries and provide instant responses by learning from past conversations and FAQs.

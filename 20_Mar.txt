@@ -1,0 +1,34 @@
+20 Messy Sentences:
+“Hiiiii broooo!!! 😂😂”
+“I luv this sooo much!!!”
+“Wat r u doing??”
+“Gr8 job 👍”
+“This is awsm!!!”
+“Plzz send me d notes”
+“OMG!!! that was crazzzyyy 😱”
+“I cant undrstand this”
+“LOL that’s funny 😂”
+“Gud mrng!!”
+“Thx for ur help”
+“Sry I’m late 😅”
+“Yessss!!! finally done”
+“Btw where r u?”
+“C u soon!”
+“Dis is not gud”
+“Hehe nice one 😄”
+“Wt is dis??”
+“Okiee 👍”
+“Noooo wayyyy!!! 😭”
+
+Issues Identified:
+Slang: luv, gr8, thx, btw, gud
+Emojis: 😂 😱 😅 👍 😄 😭
+Typos: undrstand, wat, dis, crazzzyyy
+Repeated letters: hiiiii, sooo, noooo
+
+Preprocessing Needed
+1. Convert text to lowercase: “Hiiiii” → “hiiiii”
+2. Remove emojis: 😂 → removed
+3. Correct spelling: “wat” → “what”
+4. Remove repeated letters: “soooo” → “so”
+5. Replace slang words: “luv” → “love”
